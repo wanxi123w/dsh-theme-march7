@@ -49,7 +49,7 @@ DeepSeek Harness 桌面主题。三月七用粉、白和天青渐变，背景落
 **推荐**：下载 Release 里附带的 `*.tgz`（含素材）：
 
 ```sh
-dsh plugin --profile desktop add <tgz 的本地路径或 release 链接>
+dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-march7/releases/download/v1.1.4/dsh-theme-march7-1.1.4.tgz
 ```
 
 **仅源码**（不含素材，主题会自动降级）：
