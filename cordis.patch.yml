@@ -1,0 +1,3 @@
+- insert:
+    - id: theme-march7
+      name: '@local/dsh-theme-march7'

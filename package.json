@@ -1,0 +1,19 @@
+{
+  "name": "@local/dsh-theme-march7",
+  "version": "1.1.4",
+  "author": "云离花",
+  "license": "MIT",
+  "type": "module",
+  "description": "三月七与长夜月的 DSH 昼夜主题",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "Background/March 7.jpg", "Background/evernight.jpg", "Background/opening.mp4", "Background/opening-poster.webp", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": [] }
+  }
+}
