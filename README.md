@@ -57,3 +57,18 @@ dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-march7/r
 ```sh
 dsh plugin --profile desktop add github:wanxi123w/dsh-theme-march7
 ```
+## 开发与构建
+
+| 路径 | 说明 |
+|---|---|
+| `src/` | 样式与适配器源码（`palette-scene.css`、`finishing.css`、`fan-adapter.js`） |
+| `tools/build-theme.mjs` | 把 `src/` 编译进 `lib/client.js` 与 `lib/index.js` |
+| `docs/` | 需求文档 |
+| `Background/`、`assets/` | 素材（不随仓库分发，见 Release） |
+
+```sh
+# 以特蕾西娅主题的 client.js 作为基底模板，路径按自己机器改
+node tools/build-theme.mjs ../theresa/packages/theme-theresa
+```
+
+构建会覆盖 `lib/client.js`，改完记得重装主题或刷新页面。
