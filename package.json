@@ -1,8 +1,11 @@
 {
   "name": "@local/dsh-theme-march7",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "author": "云离花",
   "license": "MIT",
+  "engines": {
+    "dsh": "^0.2.3-alpha.4"
+  },
   "type": "module",
   "description": "三月七与长夜月的 DSH 昼夜主题",
   "main": "./lib/index.js",

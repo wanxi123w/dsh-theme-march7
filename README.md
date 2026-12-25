@@ -4,6 +4,8 @@ DeepSeek Harness 桌面主题。三月七用粉、白和天青渐变，背景落
 
 ## 1.1 版
 
+1.1.5 接入 DSH 路由准入：`/march7/*` 路由显式要求认证并只允许 owner Peer 访问，同时声明 `engines.dsh`（DSH 0.2.3-alpha.4 及以上）。
+
 1.1.4 修复长夜月模式在 DSH 浅色外观下的设置控件对比度，涵盖通用设置、内置插件和桌面设置。
 
 1.1.3 修复与特蕾西娅共装时，重启后水母徽记回到鲸鱼的问题。
@@ -49,7 +51,7 @@ DeepSeek Harness 桌面主题。三月七用粉、白和天青渐变，背景落
 **推荐**：下载 Release 里附带的 `*.tgz`（含素材）：
 
 ```sh
-dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-march7/releases/download/v1.1.4/dsh-theme-march7-1.1.4.tgz
+dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-march7/releases/download/v1.1.5/dsh-theme-march7-1.1.5.tgz
 ```
 
 **仅源码**（不含素材，主题会自动降级）：
